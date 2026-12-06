@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: 換成你的網域
+Sitemap: https://example.com/sitemap-index.xml

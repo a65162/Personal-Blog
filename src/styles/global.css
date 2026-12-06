@@ -1,0 +1,87 @@
+/* 樣板入口：在這裡定義你喜歡的風格。先用 CSS 變數，之後改這幾個值就能換色。 */
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #666666;
+  --link: #0b5cad;
+  --measure: 42rem;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #e8e8e8;
+    --muted: #9a9a9a;
+    --link: #7ab7ff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1.0625rem/1.75 system-ui, -apple-system, 'Noto Sans TC', sans-serif;
+}
+
+.site-header,
+main,
+.site-footer {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.site-header {
+  padding-block: 1.5rem;
+}
+
+.site-header a {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--fg);
+}
+
+a {
+  color: var(--link);
+}
+
+time {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+
+.post-list li {
+  margin-block: 1.5rem;
+}
+
+.post-list p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+pre,
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.95em;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.site-footer {
+  padding-block: 3rem;
+  color: var(--muted);
+}
